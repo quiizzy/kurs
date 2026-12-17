@@ -1,0 +1,4 @@
+config,video,device,avg_fps,processing_time_sec,video_duration_sec,frames_processed,total_model,total_truth,abs_error,rel_error_percent,intensity_veh_per_hour,bus_model,bus_truth,car_model,car_truth,truck_model,truck_truth,van_model,van_truth
+"base (imgsz960, skip3)",video3,CPU,4.19,17.2,7.2,72,4,18,14,77.8,2000.0,0,0,4,16,0,0,0,2
+"base (imgsz960, skip3)",video4,CPU,4.95,41.79,20.77,207,35,66,31,47.0,6067.4,0,6,31,52,3,1,1,7
+"base (imgsz960, skip3)",video5,CPU,3.31,35.6,11.8,118,9,38,29,76.3,2745.8,0,3,7,32,0,0,2,3
